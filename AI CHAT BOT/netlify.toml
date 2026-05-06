@@ -1,0 +1,10 @@
+[build]
+  publish = "frontend"
+
+# Replace YOUR-BACKEND-DOMAIN below with your deployed FastAPI URL.
+# Example: https://my-chatbot-api.onrender.com
+[[redirects]]
+  from = "/api/*"
+  to = "https://YOUR-BACKEND-DOMAIN/api/:splat"
+  status = 200
+  force = true
